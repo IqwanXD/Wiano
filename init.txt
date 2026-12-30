@@ -1,0 +1,4 @@
+Nama proyek: PianoTiles
+Nama aplikasi: Wiano
+Nama paket: ru.iqwanoino.wiano
+Versi: 0.01 (78451)
