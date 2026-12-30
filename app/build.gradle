@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.iqwanoino.wiano'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ru.iqwanoino.wiano'
+        minSdk 21
+        targetSdk 34
+        versionCode 78451
+        versionName '0.01'
+    }
+}
